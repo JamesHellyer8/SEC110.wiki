@@ -1,0 +1,1 @@
+Welcome to the SEC110 wiki! for SEC-110-71 CyberSecurity course. here you will find all my notes and other Champlain college resources that I place in here. I will use this all year long and make sure it is well kept and organized 
